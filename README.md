@@ -20,37 +20,6 @@ Markowitz mean-variance portfolio optimization on 10 US tech stocks, solved with
 10. [Limitations](#10-limitations)
 ---
  
-## 1. Project Structure
- 
-```
-portfolio-optimization/
-│
-├── README.md
-│
-├── data/
-│   ├── raw/
-│   │   └── us_tech_giants_daily_history.txt
-│   └── processed/
-│       ├── prices_adj_close.csv
-│       └── daily_returns.csv
-│
-├── notebooks/
-│   ├── 01_financial_data_analysis.ipynb          # Members 1, 2, 3
-│   └── 02_non_convex_and_restored_model.ipynb    # Member 5
-│
-├── docs/
-│   ├── convexity_proof                           # Member 4
-│   ├── non_convex_report                         # Member 5
-│   ├── final_report                              # Member 6
-│   └── presentation                              # Member 6
-│
-└── figures/                                      # Member 6
-    ├── stock_trends.png
-    ├── portfolio_allocation.png
-    ├── risk_vs_return.png
-    └── models_comparison.png
-```
- 
 | Folder | Content |
 |---|---|
 | `data/raw` | Original dataset, never edited |
