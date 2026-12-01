@@ -1,4 +1,4 @@
-# Portfolio Optimization with Convex & Non-Convex Models
+# Optimization with Convex & Non-Convex Models
  
 Markowitz mean-variance portfolio optimization on 10 US tech stocks, solved with **CVXPY**. The project builds the original convex model, proves it is convex, breaks convexity with a realistic constraint, then restores it and compares the three cases.
  
